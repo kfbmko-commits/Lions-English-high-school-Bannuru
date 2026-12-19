@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SSLC Quiz</string>
+    <string name="auth_brand_subtitle">Board Exam &amp; Syllabus Prep</string>
+    <string name="auth_local_privacy_note">Your account and quiz progress are securely saved on this device.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_papers">Papers</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_sign_in">Sign In</string>
+    <string name="action_create_account">Create Account</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="action_start_quiz">Start Quiz</string>
+    <string name="action_submit_quiz">Submit Quiz</string>
+    <string name="action_retake">Retake Quiz</string>
+    <string name="action_change_password">Change Password</string>
+</resources>
